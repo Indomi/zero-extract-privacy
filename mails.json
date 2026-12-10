@@ -1,0 +1,36 @@
+{
+  "mails": [
+    {
+      "id": "builtin_v018_newbie_gift",
+      "title": "铁橡树工作室 · 新人启程大礼包",
+      "sender": "铁橡树工作室",
+      "body": "行动员你好！欢迎加入《零号撤离》v0.18.1 正式战场！\n特勤处已为你备好 ¥88,888 启动零号币、AK-74M 突击步枪与整套三级战术防护、中号战术背包、60 发 5.45mm T2 穿甲弹及战地医疗热饮补给，助你开局即巅峰、把把满载撤离！",
+      "createdAt": "2026-04-12T00:00:00Z",
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "rewards": [
+        { "credits": 88888 },
+        { "itemId": "gun_ak", "count": 1 },
+        { "itemId": "helmet", "tier": 3, "count": 1 },
+        { "itemId": "armor_vest", "tier": 3, "count": 1 },
+        { "itemId": "pack_assault", "count": 1 },
+        { "itemId": "ammo_2", "ammoGunId": "gun_ak", "count": 1 },
+        { "itemId": "medkit", "count": 2 },
+        { "itemId": "hot_ginger_tea", "count": 1 }
+      ]
+    },
+    {
+      "id": "remote_v018_coldwave_care",
+      "title": "补给站寒潮物资补给",
+      "sender": "基地后勤补给官",
+      "body": "雪峰雷达站与黑金科研岛前沿气候骤变，特勤处紧急调拨一批热姜茶、浓缩热咖啡与抗辐射针，帮助各位行动员从容应对失温与辐射风暴！",
+      "createdAt": "2026-04-09T12:00:00Z",
+      "expiresAt": "2027-04-09T23:59:59Z",
+      "rewards": [
+        { "credits": 8800 },
+        { "itemId": "hot_ginger_tea", "count": 3 },
+        { "itemId": "hot_espresso", "count": 2 },
+        { "itemId": "anti_rad_injector", "count": 2 }
+      ]
+    }
+  ]
+}
